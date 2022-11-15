@@ -80,7 +80,7 @@ venvへのパスを設定します。
 <details>
 <summary>PyInstaller</summary>
 
-## PyInstallerでexe化
+# PyInstallerでexe化
 ```
 pyinstaller filename.py --icon=filename.ico --onefile --noconsole --add-data "filename.ico;./"
 ```
